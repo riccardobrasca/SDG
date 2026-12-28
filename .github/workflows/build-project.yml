@@ -68,7 +68,7 @@ jobs:
           echo "MATHLIB_CACHE_GET_URL=https://webusers.imj-prg.fr/~riccardo.brasca/mathlib-cache" >> "$GITHUB_ENV"
 
       - name: Install and configure Lean, and get Mathlib cache
-        uses: leanprover/lean-action@50fcf42d2e460296f1a34b402e990d1b24f8b596 # v1.6.0
+        uses: leanprover/lean-action@841eaf6e2f0625d0822542fb7d8c2ebde453927c # v1.8.0
         with:
           auto-config: false
           use-github-cache: false
